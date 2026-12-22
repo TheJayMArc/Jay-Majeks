@@ -8,11 +8,15 @@ I enjoy understanding how things work, experimenting with different technologies
 ## Technical Skills
 
 **Programming:** Python, SQL
+
 **AI & LLMs:** OpenAI API, Anthropic API, AI Agents, Prompt Engineering
+
 **Automation & Integration:** n8n, REST APIs, Webhooks
+
 **Backend & Databases:** Supabase
+
 **Tools & Deployment:** Docker, Git, GitHub, Railway, Render
-**Deployment:** Docker, Railway, Render 
+
 
 Projects
 
