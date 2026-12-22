@@ -14,6 +14,7 @@ Technical Skills
 * Automation & Integration: n8n, REST APIs, Webhooks
 * Backend & Databases: Supabase
 * Tools & Deployment: Docker, Git, GitHub, Railway, Render
+* Deployment: Docker, Railway, Render 
 
 Projects
 
