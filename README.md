@@ -23,6 +23,8 @@ I enjoy understanding how things work, experimenting with different technologies
 Some of the projects I’ve been working on include:
 
 * AI-powered appointment booking and administration.
+  https://github.com/TheJayMArc/ClinicFlow
+  
 * Automated document processing and data extraction.
 * Recruitment screening and candidate evaluation.
 * Python applications integrating large language models.
