@@ -18,7 +18,7 @@ I enjoy understanding how things work, experimenting with different technologies
 **Tools & Deployment:** Docker, Git, GitHub, Railway, Render
 
 
-Projects
+## Projects
 
 Some of the projects I’ve been working on include:
 
@@ -27,7 +27,7 @@ Some of the projects I’ve been working on include:
 * Recruitment screening and candidate evaluation.
 * Python applications integrating large language models.
 
-Currently Developing
+## Currently Developing
 
 * Improving my Python programming and problem-solving skills.
 * Exploring AI engineering and agentic workflows.
